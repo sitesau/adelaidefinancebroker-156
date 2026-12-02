@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1064,
+  "structure": "umbrella",
+  "slug": "adelaidefinancebroker-156",
+  "project": "finance-brokers-adelaide-what-to-expect-44cc667acc35832f2d240d6",
+  "parent_t1_ref": "adelaidefinancebroker-014",
+  "node_role": "buffer",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "finance brokers adelaide what to expect",
+  "intended_url": "https://sitesau.github.io/adelaidefinancebroker-156/",
+  "tier": "T2",
+  "writeback_nonce": "59c31246971917c5",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/finance-brokers-adelaide-014/",
+      "anchor": "Finance Brokers Adelaide: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
